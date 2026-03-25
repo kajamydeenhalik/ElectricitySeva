@@ -1,0 +1,74 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+    font-family:cursive;
+    background-color: black;
+}
+
+nav h1{
+    font-size: 200px;
+    color: azure;   
+}
+/* nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: white;
+    height: 100vh;
+    transform: translateX(-100%);
+    transition: transform 0.5s ease-out;
+    z-index: 1000;
+    display: block;
+} */
+
+.calbox{
+    border: 4px solid rgb(103, 102, 102);
+    border-radius: 10px;
+    width:300px;
+    height:400px;
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top:100px;
+    left:75%;
+    font-size: 22px;
+    opacity: 0.8;
+    padding: 30px;
+}
+.calbox button{
+    color:black;
+    background-color: bisque;
+    width:150px;
+    padding:10px 15px;
+    margin-top: 40px;
+    margin-left: 40px;
+    border-radius: 15px;  
+}
+.calbox>label{
+    margin-top: 10px;
+}
+
+.calbox>input{
+    width:100%;
+    background-color: bisque;
+    margin-top: 10px;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+ 
+
+}
+.calbox>button:focus{
+    background-color: black;
+    color:white;
+    border-color: azure;
+}
+#result{
+    color:white;
+    font-size: 20px;
+    margin-top: 70px;
+    margin: auto;
+}
